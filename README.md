@@ -49,12 +49,12 @@ Real captures from the app, each module on a real card or project.
 | ![New project](screenshots/07-welcome.png) | **Start** — set name, module, then open a card, create a set or begin from a blank project. |
 | ![Chop](screenshots/08-chop.png) | **Chop (MK2)** — slices, keyboard audition and destination pads, in one window. |
 | ![MAP](screenshots/10-map.png) | **MAP** — all ten MK2 banks on one screen: filled pads bright, empty pads dimmed. |
-| ![Patterns](screenshots/11-mk2-patterns.png) | **Patterns** — the MK2 project read in LIVE: grid, notes per pad, MIDI export, Bounce, MULTIPAD. |
+| ![Patterns](screenshots/11-mk2-patterns.png) | **Patterns** — the MK2 project: grid, notes per pad, MIDI export, Bounce, MULTIPAD — also editable locally on iPhone/iPad. |
 | ![Screens](screenshots/12-mk2-screens.png) | **Screens** — six 128 × 64 images, pixel drawing, image import, send to the machine. |
 | ![Storage](screenshots/13-mk2-storage.png) | **USB storage** — the machine's 16 projects with name, sample count and size; rename, delete, copy. |
 
-*Pattern editor and screen editor captures are coming: they need the MK2
-connected over USB (LIVE mode).*
+*The pattern and screen editors now also work locally on iPhone/iPad; captures
+from those devices are coming.*
 
 ## Overview (PDF)
 
