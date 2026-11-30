@@ -14,7 +14,7 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 
 - **macOS 11+** — open the DMG, drag *SP Architect* to **Applications**, launch it. Signed and notarised: no warning.
 - **Windows 10/11 x64** — unzip anywhere, run `SP Architect.exe`. Unsigned: click **More info → Run anyway** the first time.
-- **iPad** — TestFlight beta, coming soon.
+- **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`).
 
 > Roland and Boss are trademarks of their respective owners. SP Architect is **not affiliated with or endorsed by Roland or Boss**. Always back up your cards before writing anything, and use the app at your own risk.
 
@@ -30,7 +30,7 @@ Binaries are published in the [Releases](https://github.com/sound-sculpture/SP-A
 
 - **macOS 11+** — `SP-Architect-macOS-universal.dmg` (universal, notarised and stapled).
 - **Windows 10/11 x64** — `SP-Architect-Windows-x64-portable.zip` (portable, unsigned: SmartScreen warns, click *More info → Run anyway*).
-- **iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (2)`).
+- **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`, universal, iOS / iPadOS 15+).
 
 The source code is not published.
 
@@ -146,11 +146,11 @@ set preparation as the other modules.
 ## Status
 
 - macOS and Windows: **1.0.0** (beta label for the first public builds).
-- iPad: **TestFlight beta** — editor/librarian, no USB link (iPadOS does not allow it).
+- iPhone and iPad: **TestFlight public beta** — editor/librarian, plus MK2 patterns and screens edited locally (no machine, no USB link: iOS does not expose the serial port).
 
 Known limits:
 
-- SP-404MK2 USB link is unavailable on iPad by design (iPadOS has no CDC-ACM access);
+- SP-404MK2 USB link is unavailable on iPhone/iPad by design (iOS has no CDC-ACM access);
 - SP-404SX / A patterns are not implemented (samples and `PAD_INFO.BIN` are);
 - Windows builds are not code-signed.
 
