@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SP Architect — préparez vos beat sets pour SP-303, SP-404 OG, SX/A, MK2 et SP-555</title>
 <link rel="alternate" hreflang="en" href="en.html">
-<meta name="description" content="SP Architect prépare vos beat sets sur Mac, PC, iPhone et iPad pour les cinq samplers Roland SP gérés (SP-303, SP-404 OG, SP-404 SX/A, SP-404 MK2, SP-555) : projet vide ou carte importée, import en lot, chop, BPM et tonalité, patterns et écrans MK2, export carte / ZIP / projet.">
+<meta name="description" content="SP Architect prépare vos beat sets sur Mac, PC, Linux, iPhone et iPad pour les cinq samplers Roland SP gérés (SP-303, SP-404 OG, SP-404 SX/A, SP-404 MK2, SP-555) : projet vide ou carte importée, import en lot, chop, BPM et tonalité, patterns et écrans MK2, export carte / ZIP / projet.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.webp">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.webp">
 <meta property="og:type" content="website">
@@ -67,7 +67,8 @@
       <a class="btn" href="#machines">Voir les machines</a>
     </div>
     <p class="tiny">Gratuit · aucune inscription · hors ligne.</p>
-  </section>
+  </div>
+</section>
 
 <section id="machines">
   <div class="wrap">
@@ -292,10 +293,10 @@
 <section id="telecharger">
   <div class="wrap">
     <p class="kicker">TÉLÉCHARGER</p>
-    <h2>Version 1.0.0 — desktop bêta.9 · iOS build 59</h2>
-    <p class="tiny" style="margin:-4px 0 14px">Desktop build <code>DE_DBdJm</code> · 25 novembre 2026 · iOS build <code>59</code> · 30 novembre 2026 · <a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/latest">toutes les versions</a></p>
-    <p class="lead">Les fichiers sont sur GitHub Releases. macOS est signé et notarisé ; Windows est un ZIP portable.</p>
-    <p class="tiny">macOS 11 ou plus récent (Apple Silicon et Intel) · Windows 10 / 11, 64 bits · iPhone et iPad : TestFlight (iOS 15+)</p>
+    <h2>Version 1.0.0 — desktop bêta.9 · Linux bêta.10 · iOS build 59</h2>
+    <p class="tiny" style="margin:-4px 0 14px">Desktop build <code>DE_DBdJm</code> · 25 novembre 2026 · Linux bêta.10 · 4 décembre 2026 · iOS build <code>59</code> · 30 novembre 2026 · <a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/latest">toutes les versions</a></p>
+    <p class="lead">Les fichiers sont sur GitHub Releases. macOS est signé et notarisé ; Windows est un ZIP portable ; Linux est fourni en AppImage et .deb (bêta).</p>
+    <p class="tiny">macOS 11 ou plus récent (Apple Silicon et Intel) · Windows 10 / 11, 64 bits · Linux x64 (AppImage / DEB) · iPhone et iPad : TestFlight (iOS 15+)</p>
     <p class="small">Aussi en PDF, pour lire ou partager hors ligne :
       <a href="SP-Architect-beta9-FR.pdf">version française</a> ·
       <a href="SP-Architect-beta9-EN.pdf">English version</a>.</p>
@@ -316,6 +317,16 @@
           <td class="hash">a5a46e9d1331095f60f78b01b68253f6beeceb18e9718d374fe32f2f01976a0e</td>
         </tr>
         <tr>
+          <td><strong>Linux x64</strong><br><span class="tiny">bêta<br>AppImage portable<br>sans installation</span></td>
+          <td class="mono"><a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/download/v1.0.0-beta.10/SP-Architect-Linux-x86_64-1.0.0-beta.10.AppImage">SP-Architect-Linux-x86_64-1.0.0-beta.10.AppImage</a><br><span class="tiny">104 Mo · AppImage · <a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/download/v1.0.0-beta.10/99-sp-architect.rules">règle udev MK2</a></span></td>
+          <td class="hash">f15c0fc6acd04750aaa1f47aa19755112b8030306b4dbec79a8acb9629bf6dff</td>
+        </tr>
+        <tr>
+          <td><strong>Linux x64</strong><br><span class="tiny">bêta<br>Debian / Ubuntu<br>règle USB MK2 incluse</span></td>
+          <td class="mono"><a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/download/v1.0.0-beta.10/SP-Architect-Linux-x86_64-1.0.0-beta.10.deb">SP-Architect-Linux-x86_64-1.0.0-beta.10.deb</a><br><span class="tiny">87 Mo · DEB · <a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/download/v1.0.0-beta.10/SP-Architect-Linux-x86_64-1.0.0-beta.10.tar.gz">tar.gz</a></span></td>
+          <td class="hash">f8f56d23ed9ffb32ffa7a6e0978e8ec46333a9d848456b32efed659f94903553</td>
+        </tr>
+        <tr>
           <td><strong>iPhone et iPad</strong><br><span class="tiny">universel<br>éditeur / librarian<br>patterns &amp; écrans MK2 en local</span></td>
           <td class="mono"><a href="https://testflight.apple.com/join/wR1hwmby">TestFlight — lien public</a><br><span class="tiny">bêta 1.0.0 (59) · iOS / iPadOS 15+ · iPhone et iPad</span></td>
           <td class="hash">—</td>
@@ -333,10 +344,16 @@
         votre PC » : <strong>Informations complémentaires</strong> → <strong>Exécuter quand même</strong>.</p>
       </div>
     </div>
+    <div class="note" style="margin-top:14px">
+      <p><strong>Linux (bêta) — premier lancement.</strong> Le <code>.deb</code> installe la règle udev
+      de la SP-404 MK2 : rebranchez la machine après l'installation. Avec l'AppImage, copiez
+      <code>99-sp-architect.rules</code> dans <code>/etc/udev/rules.d/</code> puis rechargez udev.
+      Le pont MIDI natif de la SP-555 reste spécifique à macOS ; le MIDI Web dépend de la distribution.</p>
+    </div>
 
     <p class="small" style="margin-top:18px">
       Vérifier un fichier téléchargé : <code>shasum -a 256 fichier.dmg</code> sur macOS,
-      <code>Get-FileHash fichier.zip -Algorithm SHA256</code> sous Windows.
+      <code>Get-FileHash fichier.zip -Algorithm SHA256</code> sous Windows, <code>sha256sum fichier</code> sous Linux.
     </p>
   </div>
 </section>
