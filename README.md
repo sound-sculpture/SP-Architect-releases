@@ -15,6 +15,7 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 - **macOS 11+** — open the DMG, drag *SP Architect* to **Applications**, launch it. Signed and notarised: no warning.
 - **Windows 10/11 x64** — unzip anywhere, run `SP Architect.exe`. Unsigned: click **More info → Run anyway** the first time.
 - **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`).
+- **Linux x64 (beta)** — AppImage or `.deb` from the [1.0.0-beta.10 Linux release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-beta.10). The `.deb` installs the SP-404 MK2 udev rule.
 
 > Roland and Boss are trademarks of their respective owners. SP Architect is **not affiliated with or endorsed by Roland or Boss**. Always back up your cards before writing anything, and use the app at your own risk.
 
@@ -35,6 +36,15 @@ Binaries are published in the [Releases](https://github.com/sound-sculpture/SP-A
 Previous desktop builds (beta.9 and earlier) stay available in the
 [Releases](https://github.com/sound-sculpture/SP-Architect-releases/releases)
 tab for rollback.
+
+**Linux beta: [1.0.0-beta.10](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-beta.10)** (Linux x86_64 only; macOS and Windows are on 1.0.0)
+
+- `SP-Architect-Linux-x86_64-1.0.0-beta.10.AppImage` — `chmod +x`, then run. Unsigned; runs with `--no-sandbox`.
+- `SP-Architect-Linux-x86_64-1.0.0-beta.10.deb` — recommended for the SP-404 MK2 USB link (udev rule included): `sudo apt install ./…deb`.
+- `SP-Architect-Linux-x86_64-1.0.0-beta.10.tar.gz` — portable folder.
+- `99-sp-architect.rules` — udev rule to install manually with the AppImage.
+
+Known Linux beta limitations: SP-555 MIDI uses the macOS-only native bridge (Web MIDI depends on the distribution/ALSA), the app is unsigned, and hardware USB/MIDI still needs tester validation.
 
 The source code is not published.
 
@@ -64,8 +74,8 @@ from those devices are coming.*
 
 Same content as this page, made to read or share offline:
 
-- [SP-Architect-1.0.0-FR.pdf](SP-Architect-1.0.0-FR.pdf) — français, 18 pages
-- [SP-Architect-1.0.0-EN.pdf](SP-Architect-1.0.0-EN.pdf) — English, 18 pages
+- [SP-Architect-1.0.0-FR.pdf](SP-Architect-1.0.0-FR.pdf) — français, 19 pages
+- [SP-Architect-1.0.0-EN.pdf](SP-Architect-1.0.0-EN.pdf) — English, 19 pages
 
 ## What it does
 
@@ -151,12 +161,14 @@ set preparation as the other modules.
 
 - macOS and Windows: **1.0.0**.
 - iPhone and iPad: **TestFlight public beta** — editor/librarian, plus MK2 patterns and screens edited locally (no machine, no USB link: iOS does not expose the serial port).
+- Linux x64: **beta.10** (AppImage / `.deb`); hardware USB/MIDI validation still in progress.
 
 Known limits:
 
 - SP-404MK2 USB link is unavailable on iPhone/iPad by design (iOS has no CDC-ACM access);
 - SP-404SX / A patterns are not implemented (samples and `PAD_INFO.BIN` are);
-- Windows builds are not code-signed.
+- Windows builds are not code-signed;
+- Linux builds are unsigned, and SP-555 MIDI depends on the distribution's Web MIDI / ALSA setup.
 
 ## Credits
 
