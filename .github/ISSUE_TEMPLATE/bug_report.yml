@@ -12,8 +12,8 @@ body:
     id: version
     attributes:
       label: Version and build
-      description: Shown in À propos / About (e.g. 1.0.0-beta.2, build cjMWZt_F)
-      placeholder: 1.0.0-beta.2 · cjMWZt_F
+      description: Shown in À propos / About (e.g. 1.0.0, build B875o4-A)
+      placeholder: 1.0.0 · B875o4-A
     validations:
       required: true
 

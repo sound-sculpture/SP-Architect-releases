@@ -1,0 +1,2 @@
+bfe7e8253d5fab5049796bd22eef69ae9f43aba6b0fe95aa9a6eeec45b3977b2  SP-Architect-macOS-universal.dmg
+8311d77bd762030baf576e3390444481357f354ea3c97b203df1266f3d6be27e  SP-Architect-Windows-x64-portable.zip

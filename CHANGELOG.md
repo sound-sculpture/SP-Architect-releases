@@ -1,5 +1,22 @@
 # Changelog
 
+## Build B875o4-A — 1.0.0 : version desktop finale (macOS et Windows)
+
+- **macOS universel** : un seul DMG pour Apple Silicon et Intel, signé
+  Developer ID, **notarié et agrafé**. L'icône de l'application est celle de
+  SP Architect (elle affichait encore l'icône Electron).
+- **Windows — correctif ZIP/.spa** : l'écriture des fichiers multi-chunks
+  repartait à l'offset 0 à chaque bloc ; l'archive était tronquée, sans
+  répertoire central. Elle utilise maintenant la position absolue
+  `entry.bytes + offset`. Export ZIP et sauvegarde/restauration `.spa` validés
+  sur carte SX.
+- **À propos** : version **1.0.0**.
+- **Validé sur machine** : imports SX, OG, 303, 555 et MK2 (`.spa` et dossier),
+  exports ZIP, Write carte / Open Card, MK2 USB (liste des projets, LIVE,
+  envoi d'un pad).
+- **Hors de cette publication** : App Store macOS (build 8) et iOS restent en
+  attente ; Android v5 et Linux beta.10 sont inchangés.
+
 ## Build DE_DBdJm — 1.0.0-beta.9 : effacement après une session LIVE
 
 - **Effacer un projet juste après une session LIVE** : l'unité restait sur son
