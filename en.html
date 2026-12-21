@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SP Architect — prepare your beat sets for SP-303, SP-404 OG, SX/A, MK2 and SP-555</title>
 <link rel="alternate" hreflang="fr" href="index.html">
-<meta name="description" content="SP Architect prepares your beat sets on Mac, PC and Linux for the five supported Roland SP samplers (SP-303, SP-404 OG, SP-404 SX/A, SP-404 MK2, SP-555): blank project or imported card, batch import, chop, BPM and key, MK2 patterns and screens, export to card / ZIP / project.">
+<meta name="description" content="SP Architect prepares your beat sets on Mac, PC, Linux, Android, iPhone and iPad for the five supported Roland SP samplers (SP-303, SP-404 OG, SP-404 SX/A, SP-404 MK2, SP-555): blank project or imported card, batch import, chop, BPM and key, MK2 patterns and screens, export to card / ZIP / project.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.webp">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.webp">
 <meta property="og:type" content="website">
@@ -57,7 +57,8 @@
       a card the machine already wrote: the app understands it, recovers the samples and settings,
       and lets you rearrange everything. On the SP-404 MK2 you can also plug the machine in over
       USB and work directly inside its projects, without going through the card. On iPhone and
-      iPad, the editor, librarian and MK2 patterns/screens run locally. Then write the card, a ZIP
+      iPad, the editor, librarian and MK2 patterns/screens run locally. On Android, the full app
+      runs, including the MK2 USB link (OTG cable). Then write the card, a ZIP
       or a project file —
       <em>“one app to rule them all”</em>, for these five anyway — and go play.
     </p>
@@ -282,6 +283,7 @@
       <li><strong>SP-404 SX/A:</strong> samples and settings handled, patterns not yet.</li>
       <li><strong>iPhone and iPad:</strong> editor, librarian, and MK2 patterns and screens edited locally (no machine). The USB link and machine control are not available on iOS (iOS/iPadOS do not expose the serial port).</li>
       <li><strong>Windows:</strong> MK2 USB link available through the serial bridge, as on macOS; the executable is unsigned.</li>
+      <li><strong>Android:</strong> signed APK (Android 7.0+), MK2 USB link via OTG cable. "Open a card" picks the card's files (Android has no folder picker for this input): flat SP-303 cards work; nested OG / SX-A / SP-555 / MK2 folders cannot be selected as a folder from this button.</li>
       <li><strong>Conversion:</strong> preparing a long sample takes time (computation, not a copy). The window shows the remaining time.</li>
     </ul>
   </div>
@@ -290,10 +292,10 @@
 <section id="download">
   <div class="wrap">
     <p class="kicker">DOWNLOAD</p>
-    <h2>Version 1.0.0 — macOS and Windows · Linux beta.10 · iOS build 59</h2>
-    <p class="tiny" style="margin:-4px 0 14px">Desktop build <code>B875o4-A</code> · 9 December 2026 · Linux beta.10 · 4 December 2026 · iOS build <code>59</code> · 30 November 2026 · <a href="https://github.com/sound-sculpture/SP-Architect-releases/releases">all versions</a></p>
-    <p class="lead">Files live on GitHub Releases. macOS is signed and notarised; Windows is a portable ZIP; Linux is available as AppImage and .deb (beta).</p>
-    <p class="tiny">macOS 11 or later (Apple Silicon and Intel) · Windows 10 / 11, 64-bit · Linux x64 (AppImage / DEB) · iPhone and iPad: TestFlight (iOS 15+)</p>
+    <h2>Version 1.0.0 — macOS and Windows · Linux beta.10 · iOS build 59 · Android v13</h2>
+    <p class="tiny" style="margin:-4px 0 14px">Desktop build <code>B875o4-A</code> · 9 December 2026 · Linux beta.10 · 4 December 2026 · iOS build <code>59</code> · 30 November 2026 · Android v13 · 19 December 2026 · <a href="https://github.com/sound-sculpture/SP-Architect-releases/releases">all versions</a></p>
+    <p class="lead">Files live on GitHub Releases. macOS is signed and notarised; Windows is a portable ZIP; Linux is available as AppImage and .deb (beta); Android is a signed APK (MK2 USB link over OTG).</p>
+    <p class="tiny">macOS 11 or later (Apple Silicon and Intel) · Windows 10 / 11, 64-bit · Linux x64 (AppImage / DEB) · iPhone and iPad: TestFlight (iOS 15+) · Android 7.0+ (APK)</p>
     <p class="small">Also as a PDF, to read or share offline:
       <a href="SP-Architect-1.0.0-FR.pdf">version française</a> ·
       <a href="SP-Architect-1.0.0-EN.pdf">English version</a>.</p>
@@ -328,6 +330,11 @@
           <td class="mono"><a href="https://testflight.apple.com/join/wR1hwmby">TestFlight — public link</a><br><span class="tiny">beta 1.0.0 (59) · iOS / iPadOS 15+ · iPhone and iPad</span></td>
           <td class="hash">—</td>
         </tr>
+        <tr>
+          <td><strong>Android</strong><br><span class="tiny">7.0 or later<br>signed APK<br>MK2 USB link (OTG)</span></td>
+          <td class="mono"><a href="https://github.com/sound-sculpture/SP-Architect-releases/releases/download/v1.0.0-android-v13/SP-Architect-Android-1.0.0-v13.apk">SP-Architect-Android-1.0.0-v13.apk</a><br><span class="tiny">5.2 MB · APK</span></td>
+          <td class="hash">cdf2bbee5c48d4960d46d9bfa0871bd32201f5a4e4bad137bf45312e291491fd</td>
+        </tr>
       </tbody>
     </table>
 
@@ -348,6 +355,11 @@
       udev rule: reconnect the machine after installing. With the AppImage, copy
       <code>99-sp-architect.rules</code> to <code>/etc/udev/rules.d/</code> and reload udev.
       The native SP-555 MIDI bridge remains macOS-only; Web MIDI depends on the distribution.</p>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <p><strong>Android — first launch.</strong> The APK is signed and distributed outside Google Play:
+      allow installation from your browser or file manager. For the SP-404 MK2, use a USB OTG cable and
+      accept Android's USB access prompt.</p>
     </div>
 
     <p class="small" style="margin-top:18px">
