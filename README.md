@@ -16,7 +16,7 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 - **Windows 10/11 x64** — unzip anywhere, run `SP Architect.exe`. Unsigned: click **More info → Run anyway** the first time.
 - **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`).
 - **Linux x64 (beta)** — AppImage or `.deb` from the [1.0.0-beta.10 Linux release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-beta.10). The `.deb` installs the SP-404 MK2 udev rule.
-- **Android 7.0+** — signed APK from the [Android 1.0.0-v13 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v13); sideload it (not on Google Play). The SP-404 MK2 USB link needs a USB OTG cable.
+- **Android 7.0+** — signed APK from the [Android 1.0.0-v13 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14); sideload it (not on Google Play). The SP-404 MK2 USB link needs a USB OTG cable.
 
 > Roland and Boss are trademarks of their respective owners. SP Architect is **not affiliated with or endorsed by Roland or Boss**. Always back up your cards before writing anything, and use the app at your own risk.
 
@@ -35,9 +35,9 @@ Binaries are published in the [Releases](https://github.com/sound-sculpture/SP-A
 - **Windows 10/11 x64** — `SP-Architect-Windows-x64-portable.zip` (portable, unsigned: SmartScreen warns, click *More info → Run anyway*).
 - **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`, universal, iOS / iPadOS 15+).
 
-**Android: [1.0.0-v13](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v13)** (Android 7.0+; MK2 USB link over OTG)
+**Android: [1.0.0-v14](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14)** (Android 7.0+; MK2 USB link over OTG)
 
-- `SP-Architect-Android-1.0.0-v13.apk` — signed APK (5.2 MB). Sideload it outside Google Play; accept Android's USB access prompt for the MK2.
+- `SP-Architect-Android-1.0.0-v14.apk` — signed APK (5.2 MB). Sideload it outside Google Play; accept Android's USB access prompt for the MK2.
 - Known Android limitation: "Open a card" selects the card's files because Android's document picker has no folder mode; flat SP-303 cards work, nested OG / SX-A / SP-555 / MK2 card folders cannot be chosen as a folder from this button. SP-202 / SP-505 are not in the target selector.
 
 Previous desktop builds (beta.9 and earlier) stay available in the
@@ -169,7 +169,7 @@ set preparation as the other modules.
 - macOS and Windows: **1.0.0**.
 - iPhone and iPad: **TestFlight public beta** — editor/librarian, plus MK2 patterns and screens edited locally (no machine, no USB link: iOS does not expose the serial port).
 - Linux x64: **beta.10** (AppImage / `.deb`); hardware USB/MIDI validation still in progress.
-- Android: **1.0.0-v13** — signed APK (Android 7.0+), MK2 USB link over OTG; validated on a Nothing Phone (1) + SP-404MKII.
+- Android: **1.0.0-v14** — signed APK (Android 7.0+), MK2 USB link over OTG; validated on a Nothing Phone (1) + SP-404MKII.
 
 Known limits:
 
