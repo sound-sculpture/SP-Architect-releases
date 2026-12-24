@@ -23,8 +23,9 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 ## Downloads
 
 > GitHub adds *Source code (zip/tar.gz)* archives to every release. They only
-> contain the documentation of this repository — **no application source code**.
-> The source code is not published.
+> contain the documentation of this repository. Source code for the desktop
+> and Android applications is published under GPL-3.0-or-later at
+> [sound-sculpture/SP-Architect-App](https://github.com/sound-sculpture/SP-Architect-App).
 
 Binaries are published in the [Releases](https://github.com/sound-sculpture/SP-Architect-releases/releases) tab.
 
@@ -52,7 +53,7 @@ tab for rollback.
 
 Known Linux beta limitations: SP-555 MIDI uses the macOS-only native bridge (Web MIDI depends on the distribution/ALSA), the app is unsigned, and hardware USB/MIDI still needs tester validation.
 
-The source code is not published.
+Source code (desktop + Android, GPL-3.0-or-later): [sound-sculpture/SP-Architect-App](https://github.com/sound-sculpture/SP-Architect-App).
 
 ## Screenshots
 
@@ -181,7 +182,7 @@ Known limits:
 
 Thanks to the beta testers: **Owae.ga (thank you A LOT)**, Vinyl Sim Collective, 97Specials, Annawak, Flanders, Jesus Crise, Just Charly Brown, Mayaewk, Tohaj, Tsy and Zenover.
 
-Formats and protocol were established from public documentation and our own readings of the machines. No third-party source code is included. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+The SP-404 MK2 USB protocol implementation is based on [TuscanPL/SparkyMK2](https://github.com/TuscanPL/SparkyMK2) (GPL-3.0-or-later); other format notes and acknowledgements are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Privacy
 
@@ -189,9 +190,7 @@ No data is collected. See [PRIVACY.md](PRIVACY.md).
 
 ## License
 
-**Free of charge to use** as a compiled binary. The source code is not published
-and is not distributed in any form.
-
-Redistribution, resale, decompilation or reuse of the code requires written
-permission — see [LICENSE.md](LICENSE.md) (summary) and [EULA.md](EULA.md)
-(full text).
+Desktop (macOS, Windows, Linux) and Android are free software under the **GNU
+GPL v3.0 or later** — see [LICENSE.md](LICENSE.md) and the source repository
+[sound-sculpture/SP-Architect-App](https://github.com/sound-sculpture/SP-Architect-App).
+The iOS/App Store app is maintained separately.

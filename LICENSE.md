@@ -1,41 +1,38 @@
 # License — SP Architect
 
-Copyright © 2026 Sébastien Charpiot. All rights reserved.
+Copyright © 2026 Sébastien Charpiot.
 
-SP Architect is **free of charge**: you can download it and use it without
-paying, without an account and without any registration.
+## Desktop and Android — GNU GPL v3.0 or later
 
-The **source code is not published**. This repository distributes binaries and
-documentation only; no source code is distributed in any form.
+The SP Architect desktop application (macOS, Windows, Linux) and the Android
+application are **free software**: you can redistribute them and/or modify them
+under the terms of the **GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version**.
 
-## You may
+- Source code: [https://github.com/sound-sculpture/SP-Architect-App](https://github.com/sound-sculpture/SP-Architect-App)
+- License text: [https://github.com/sound-sculpture/SP-Architect-App/blob/main/LICENSE](https://github.com/sound-sculpture/SP-Architect-App/blob/main/LICENSE)
+- Notices and attribution: [https://github.com/sound-sculpture/SP-Architect-App/blob/main/NOTICE](https://github.com/sound-sculpture/SP-Architect-App/blob/main/NOTICE)
 
-- install and run the binaries on your own machines;
-- use the app for personal or commercial music production;
-- do whatever you want with the files **you** create with it (cards, ZIPs,
-  project files, audio exports, screenshots);
-- share a link to this repository or to a release.
+This program is distributed in the hope that it will be useful, but **without
+any warranty**, without even the implied warranty of merchantability or fitness
+for a particular purpose. You remain responsible for backing up your projects
+and your cards before any write operation.
 
-## You may not, without written permission
+The SP-404 MK2 USB protocol implementation is based on
+[SparkyMK2](https://github.com/TuscanPL/SparkyMK2) by TuscanPL
+(GPL-3.0-or-later); see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and
+the source repository `NOTICE`.
 
-- redistribute, resell, rent, sublicense, host or bundle the binaries
-  (including in a paid product, a paid service or a hardware bundle);
-- decompile, disassemble, reverse-engineer or modify the application;
-- reuse its code or its assets in another project;
-- publish a modified version.
+## iOS
 
-## Permission requests
+The iOS/iPadOS application distributed through TestFlight and the App Store is
+maintained as a separate build with its own distribution terms.
 
-Any use that is not listed under "You may" requires a written permission.
-Open an issue on this repository describing what you want to do; a short answer
-is usually enough.
+## Files you create
 
-## No warranty
-
-The application is provided "as is", without warranty of any kind, express or
-implied. You remain responsible for backing up your projects and your cards
-before any write operation. The author cannot be held liable for any data loss
-or damage to your equipment or media.
+Cards, ZIPs, project files and audio exports you create with SP Architect belong
+to you; the GPL applies to the application itself, not to your music or exports.
 
 ## Trademarks
 
