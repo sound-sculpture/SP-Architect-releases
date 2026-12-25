@@ -1,5 +1,15 @@
 # Changelog
 
+## Desktop 1.0.1 — 25 décembre 2026 : reconstruction de maintenance (licence et attribution)
+
+- **Aucun changement fonctionnel** par rapport à 1.0.0 : mêmes modules, projets, exports et comportement USB MK2.
+- **À propos / licence / crédits** : GPL-3.0-or-later, lien vers le code source public `sound-sculpture/SP-Architect-App`, crédit SparkyMK2 (TuscanPL) pour l'implémentation USB SP-404 MK2.
+- **macOS universel** : signé Developer ID, notarié et agrafé ; DMG validé Gatekeeper.
+- **Windows x64** : ZIP portable reconstruit, icône et payload corrigés.
+- **Linux x64** : AppImage, `.deb` et `.tar.gz` construits et testés par GitHub Actions (smoke tests `.deb` et AppImage).
+- **Source** : `sound-sculpture/SP-Architect-App`, tag `v1.0.1`.
+- **Hors de cette publication** : iOS/App Store et macOS MAS restent inchangés.
+
 ## Build B875o4-A — 1.0.0 : version desktop finale (macOS et Windows)
 
 - **macOS universel** : un seul DMG pour Apple Silicon et Intel, signé

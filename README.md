@@ -15,8 +15,8 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 - **macOS 11+** — open the DMG, drag *SP Architect* to **Applications**, launch it. Signed and notarised: no warning.
 - **Windows 10/11 x64** — unzip anywhere, run `SP Architect.exe`. Unsigned: click **More info → Run anyway** the first time.
 - **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`).
-- **Linux x64 (beta)** — AppImage or `.deb` from the [1.0.0-beta.10 Linux release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-beta.10). The `.deb` installs the SP-404 MK2 udev rule.
-- **Android 7.0+** — signed APK from the [Android 1.0.0-v13 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14); sideload it (not on Google Play). The SP-404 MK2 USB link needs a USB OTG cable.
+- **Linux x64** — AppImage, `.deb` or `.tar.gz` from the [1.0.1 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.1). The `.deb` installs the SP-404 MK2 udev rule.
+- **Android 7.0+** — signed APK from the [Android 1.0.0-v14 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14); sideload it (not on Google Play). The SP-404 MK2 USB link needs a USB OTG cable.
 
 > Roland and Boss are trademarks of their respective owners. SP Architect is **not affiliated with or endorsed by Roland or Boss**. Always back up your cards before writing anything, and use the app at your own risk.
 
@@ -29,10 +29,11 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 
 Binaries are published in the [Releases](https://github.com/sound-sculpture/SP-Architect-releases/releases) tab.
 
-**Latest: [1.0.0](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0)**
+**Latest: [1.0.1](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.1)** — maintenance rebuild of desktop 1.0.0 (same features; corrected About/licence/credits).
 
 - **macOS 11+** — `SP-Architect-macOS-universal.dmg` (universal, notarised and stapled).
 - **Windows 10/11 x64** — `SP-Architect-Windows-x64-portable.zip` (portable, unsigned: SmartScreen warns, click *More info → Run anyway*).
+- **Linux x64** — `SP-Architect-Linux-x86_64-1.0.1.AppImage`, `.deb` (installs the SP-404 MK2 udev rule) or `.tar.gz` (portable folder). Unsigned; AppImage runs with `--no-sandbox`.
 - **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`, universal, iOS / iPadOS 15+).
 
 **Android: [1.0.0-v14](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14)** (Android 7.0+; MK2 USB link over OTG)
@@ -44,14 +45,14 @@ Previous desktop builds (beta.9 and earlier) stay available in the
 [Releases](https://github.com/sound-sculpture/SP-Architect-releases/releases)
 tab for rollback.
 
-**Linux beta: [1.0.0-beta.10](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-beta.10)** (Linux x86_64 only; macOS and Windows are on 1.0.0)
+**Linux: [1.0.1](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.1)** (Linux x86_64 only)
 
-- `SP-Architect-Linux-x86_64-1.0.0-beta.10.AppImage` — `chmod +x`, then run. Unsigned; runs with `--no-sandbox`.
-- `SP-Architect-Linux-x86_64-1.0.0-beta.10.deb` — recommended for the SP-404 MK2 USB link (udev rule included): `sudo apt install ./…deb`.
-- `SP-Architect-Linux-x86_64-1.0.0-beta.10.tar.gz` — portable folder.
+- `SP-Architect-Linux-x86_64-1.0.1.AppImage` — `chmod +x`, then run. Unsigned; runs with `--no-sandbox`.
+- `SP-Architect-Linux-x86_64-1.0.1.deb` — recommended for the SP-404 MK2 USB link (udev rule included): `sudo apt install ./…deb`.
+- `SP-Architect-Linux-x86_64-1.0.1.tar.gz` — portable folder.
 - `99-sp-architect.rules` — udev rule to install manually with the AppImage.
 
-Known Linux beta limitations: SP-555 MIDI uses the macOS-only native bridge (Web MIDI depends on the distribution/ALSA), the app is unsigned, and hardware USB/MIDI still needs tester validation.
+Known Linux limitations: SP-555 MIDI uses the macOS-only native bridge (Web MIDI depends on the distribution/ALSA), the app is unsigned, and hardware USB/MIDI still needs tester validation.
 
 Source code (desktop + Android, GPL-3.0-or-later): [sound-sculpture/SP-Architect-App](https://github.com/sound-sculpture/SP-Architect-App).
 
@@ -166,9 +167,9 @@ set preparation as the other modules.
 
 ## Status
 
-- macOS and Windows: **1.0.0**.
+- macOS, Windows and Linux: **1.0.1** (maintenance rebuild of 1.0.0; corrected About/licence/credits).
 - iPhone and iPad: **TestFlight public beta** — editor/librarian, plus MK2 patterns and screens edited locally (no machine, no USB link: iOS does not expose the serial port).
-- Linux x64: **beta.10** (AppImage / `.deb`); hardware USB/MIDI validation still in progress.
+- Linux x64: **1.0.1** (AppImage / `.deb` / `.tar.gz`); hardware USB/MIDI validation still in progress.
 - Android: **1.0.0-v14** — signed APK (Android 7.0+), MK2 USB link over OTG; validated on a Nothing Phone (1) + SP-404MKII.
 
 Known limits:

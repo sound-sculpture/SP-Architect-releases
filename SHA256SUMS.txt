@@ -1,2 +1,7 @@
 bfe7e8253d5fab5049796bd22eef69ae9f43aba6b0fe95aa9a6eeec45b3977b2  SP-Architect-macOS-universal.dmg
 8311d77bd762030baf576e3390444481357f354ea3c97b203df1266f3d6be27e  SP-Architect-Windows-x64-portable.zip
+d72508dfa893de52d756df9fa6574bba1148a86e12ac7cf01c5f06036a95bedb  SP-Architect-macOS-universal.dmg
+038dcde34ba1b5a96569bac52dd4e9d164b76ac4ded389262252c414dd5b72c1  SP-Architect-Windows-x64-portable.zip
+5e337c8dd3a72d35b16a1f04d5fd199f861e8f4c0dbd4a056ed6e54c4bb67545  SP-Architect-Linux-x86_64-1.0.1.AppImage
+6779d3a8d9b807ec888b60bc3750c480a9d55f38893ff610317ae964ffc814ef  SP-Architect-Linux-x86_64-1.0.1.deb
+5797c01c910c5eb51460387311b102496dffe86556f915ed1c88fbce51505f81  SP-Architect-Linux-x86_64-1.0.1.tar.gz
