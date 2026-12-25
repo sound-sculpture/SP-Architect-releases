@@ -14,7 +14,7 @@ SP Architect lets you build a set on your computer, edit every pad parameter, co
 
 - **macOS 11+** — open the DMG, drag *SP Architect* to **Applications**, launch it. Signed and notarised: no warning.
 - **Windows 10/11 x64** — unzip anywhere, run `SP Architect.exe`. Unsigned: click **More info → Run anyway** the first time.
-- **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`).
+- **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (76)`).
 - **Linux x64** — AppImage, `.deb` or `.tar.gz` from the [1.0.1 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.1). The `.deb` installs the SP-404 MK2 udev rule.
 - **Android 7.0+** — signed APK from the [Android 1.0.0-v14 release](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14); sideload it (not on Google Play). The SP-404 MK2 USB link needs a USB OTG cable.
 
@@ -34,7 +34,7 @@ Binaries are published in the [Releases](https://github.com/sound-sculpture/SP-A
 - **macOS 11+** — `SP-Architect-macOS-universal.dmg` (universal, notarised and stapled).
 - **Windows 10/11 x64** — `SP-Architect-Windows-x64-portable.zip` (portable, unsigned: SmartScreen warns, click *More info → Run anyway*).
 - **Linux x64** — `SP-Architect-Linux-x86_64-1.0.1.AppImage`, `.deb` (installs the SP-404 MK2 udev rule) or `.tar.gz` (portable folder). Unsigned; AppImage runs with `--no-sandbox`.
-- **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (59)`, universal, iOS / iPadOS 15+).
+- **iPhone + iPad** — TestFlight public beta: [testflight.apple.com/join/wR1hwmby](https://testflight.apple.com/join/wR1hwmby) (build `1.0.0 (76)`, universal, iOS / iPadOS 15+).
 
 **Android: [1.0.0-v14](https://github.com/sound-sculpture/SP-Architect-releases/releases/tag/v1.0.0-android-v14)** (Android 7.0+; MK2 USB link over OTG)
 
